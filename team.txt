@@ -1,3 +1,3 @@
 project: oss-hw2-3022
 owner: kimjonghak
-status: main-kimjonghak
+status: merged-3022 by kimjonghak
